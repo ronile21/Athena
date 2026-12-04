@@ -1,0 +1,18 @@
+# Python local artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Local secrets and research captures
+.env
+.env.*
+!.env.example
+*.pcap
+*.pcapng
+*.cap
